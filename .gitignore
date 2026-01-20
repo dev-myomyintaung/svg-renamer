@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+
+# PyInstaller
+*.manifest
+*.spec
+build/
+dist/
+
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
